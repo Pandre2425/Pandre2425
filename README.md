@@ -1,16 +1,28 @@
-## Hi there 👋
+# Pablo André Ruíz Enriquez
 
-<!--
-**Pandre2425/Pandre2425** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador full stack junior en Quetzaltenango, Guatemala. Cerré los cursos de Ingeniería en Sistemas en la Universidad Mariano Gálvez y estoy pendiente de graduarme. Busco trabajo remoto en desarrollo, pruebas de software o soporte técnico.
 
-Here are some ideas to get you started:
+*English: Junior full stack developer based in Guatemala (GMT-6), looking for remote work in development, QA or technical support. Spanish native, intermediate English.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+**[AntojosGo](https://github.com/Pandre2425/AntojosGo)** ([antojosgo.com](https://www.antojosgo.com))
+Web y app de Android que recomienda dónde comer en Quetzaltenango. Es mi proyecto de graduación. Next.js, React, TypeScript, Expo y Supabase, con 31 rutas de API y 67 pruebas automáticas.
+
+**[Skynet, gestión de clientes y cuentas](https://github.com/Pandre2425/Skynet-automatization-de-cuentas-)**
+Sistema web con Laravel, MySQL y JavaScript para administrar clientes y sus cuentas sin recargar la página.
+
+**[banco_gt](https://github.com/Pandre2425/migraciones)**
+Proyecto académico en Laravel y MySQL: clientes y cuentas, con reglas para no borrar cuentas con saldo.
+
+## Con qué trabajo
+
+- **Web:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS
+- **Servidor:** Node.js, PHP (Laravel), C#, ASP.NET, Java
+- **Datos:** PostgreSQL, MySQL, SQL Server, Supabase
+- **Móvil:** React Native, Expo
+- **Pruebas y herramientas:** pruebas automáticas, MantisBT, Git, Vercel
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/pabloandreruiz) | pabloruiz0123@gmail.com
