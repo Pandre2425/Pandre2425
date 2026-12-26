@@ -6,13 +6,13 @@ Desarrollador full stack junior en Quetzaltenango, Guatemala. Cerré los cursos 
 
 ## Proyectos
 
-**[AntojosGo](https://github.com/Pandre2425/AntojosGo)** ([antojosgo.com](https://www.antojosgo.com))
+**[AntojosGo](https://github.com/Pandre2425/AntojosGo)** ([antojosgo.com](https://www.antojosgo.com))<br>
 Web y app de Android que recomienda dónde comer en Quetzaltenango. Es mi proyecto de graduación. Next.js, React, TypeScript, Expo y Supabase, con 31 rutas de API y 67 pruebas automáticas.
 
-**[Skynet, gestión de clientes y cuentas](https://github.com/Pandre2425/Skynet-automatization-de-cuentas-)**
+**[Skynet, gestión de clientes y cuentas](https://github.com/Pandre2425/Skynet-automatization-de-cuentas-)**<br>
 Sistema web con Laravel, MySQL y JavaScript para administrar clientes y sus cuentas sin recargar la página.
 
-**[banco_gt](https://github.com/Pandre2425/migraciones)**
+**[banco_gt](https://github.com/Pandre2425/migraciones)**<br>
 Proyecto académico en Laravel y MySQL: clientes y cuentas, con reglas para no borrar cuentas con saldo.
 
 ## Con qué trabajo
